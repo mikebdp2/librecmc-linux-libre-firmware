@@ -1,0 +1,8 @@
+*.o
+.depfiles
+dump_cis
+pack_cis
+lex_cis.c
+yacc_cis.c
+yacc_cis.h
+*~

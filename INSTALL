@@ -1,0 +1,38 @@
+Briefly, running "make" without specifying any targets will build
+everything. You may not necessarily want everything though and can
+also specify targets to make. For example:
+
+        make av7110
+
+Please see the included Makefile for a list of all available targets.
+
+Once the desired things are built, "make install" will put them into
+the appropriate place, which is /lib/firmware by default although you
+can override this with something like:
+
+        make prefix=/desired/path
+
+In order to build everything you will need the following on the host 
+system:
+	* A C compiler, like GCC
+	* Cmake
+	* GNU Bison/YACC
+	* GNU Flex
+	* GNU Gperf
+	* GNU Make
+	* GNU Wget
+        * GNU C cross-compiler for ARM:
+                - arm-linux-gnueabi-gcc
+                - arm-linux-gnueabi-ld
+                - arm-linux-gnueabi-objcopy
+
+CARL9170 Firmware Configuration
+When building the carl9170 firmware you will be prompted with
+configuration questions.
+
+-----
+Copyright (C) 2017 Jason Self <j@jxself.org>
+Copying and distribution of this file, with or without modification,
+are permitted in any medium without royalty provided the copyright
+notice and this notice are preserved.  This file is offered as-is,
+without any warranty.

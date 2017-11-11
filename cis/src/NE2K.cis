@@ -1,0 +1,12 @@
+#
+# Replacement CIS for various busted NE2000-compatible cards
+#
+dev_info
+  NULL 0ns, 512b
+vers_1 4.1, "PCMCIA", "Ethernet", "", ""
+funcid network_adapter
+config base 0x03f8 mask 0x0003 last_index 0x20
+cftable_entry 0x20 [default]
+  Vcc Vnom 5V
+  io 0x0000-0x001f [lines=5] [8bit] [16bit]
+  irq mask 0xffff [level]
