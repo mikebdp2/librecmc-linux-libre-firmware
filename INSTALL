@@ -10,7 +10,7 @@ Once the desired things are built, "make install" will put them into
 the appropriate place, which is /lib/firmware by default although you
 can override this with something like:
 
-        make prefix=/desired/path
+        make prefix=/desired/path install
 
 In order to build everything you will need the following on the host 
 system:
