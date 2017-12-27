@@ -8,6 +8,25 @@
  *******************************************************\
 
 /*
+ * Copyright (C) 2008 Robert Millan <rmh@aybabtu.com>
+ *
+ * This file is free software: you can redistribute it and/or modify
+ * it under the terms of the GNU General Public License as published
+ * by the Free Software Foundation, either version 3 of the License,
+ * or (at your option) any later version.
+ *
+ * This program is distributed in the hope that it will be useful,
+ * but WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU
+ * General Public License for more details.
+ *
+ * You should have received a copy of the GNU General Public License
+ * along with this program. If not, see
+ * <http://www.gnu.org/licenses/>.
+ *
+ * This file incorporates work covered by the following copyright and
+ * permission notice:
+ *
  * Copyright (C) 1990-1994 Quinn C. Jensen
  *
  * Permission to use, copy, modify, distribute, and sell this software
@@ -29,8 +48,6 @@ static char *Copyright = "Copyright (C) 1990-1994 Quinn C. Jensen";
 #include "a56.h"
 
 #define MAX 1024
-
-char *alloc();
 
 FILE *open_read(file)
 char *file;
