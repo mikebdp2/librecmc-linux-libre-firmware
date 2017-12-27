@@ -8,6 +8,25 @@
  *******************************************************\
 
 /*
+ * Copyright (C) 2012 Thorsten Alteholz <debian@alteholz.de>
+ *
+ * This file is free software: you can redistribute it and/or modify
+ * it under the terms of the GNU General Public License as published
+ * by the Free Software Foundation, either version 3 of the License,
+ * or (at your option) any later version.
+ *
+ * This program is distributed in the hope that it will be useful,
+ * but WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU
+ * General Public License for more details.
+ *
+ * You should have received a copy of the GNU General Public License
+ * along with this program. If not, see
+ * <http://www.gnu.org/licenses/>.
+ *
+ * This file incorporates work covered by the following copyright and
+ * permission notice:
+ *
  * Copyright (C) 1990-1998 Quinn C. Jensen
  *
  * Permission to use, copy, modify, distribute, and sell this
@@ -75,7 +94,7 @@ yylex()
 	case CHEX:
 		yylval.n.type = INT;
 		yylval.n.seg = ANY;
-		yylval.n.val.i = strtol(tok, 0, 16);
+		yylval.n.val.i = a56_strtol(tok, 0, 16);
 		RET(CHEX);
 		break;
 	case CDEC:

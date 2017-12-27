@@ -9,6 +9,7 @@
 
 /*
  * Copyright (C) 2008 Robert Millan <rmh@aybabtu.com>
+ * Copyright (C) 2012 Thorsten Alteholz <debian@alteholz.de>
  *
  * This file is free software: you can redistribute it and/or modify
  * it under the terms of the GNU General Public License as published
@@ -151,7 +152,7 @@ int size;
 	(c) >= 'A' && (c) <= 'Z' || \
 	(c) >= 'a' && (c) <= 'z')
 
-strtol(s, p, base)
+a56_strtol(s, p, base)
 register char *s, **p;
 register int base;
 {
