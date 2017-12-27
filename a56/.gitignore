@@ -1,0 +1,16 @@
+a56
+getopt.o
+gram.c
+gram.h
+gram.o
+keybld
+keybld.o
+kparse.c
+kparse.o
+ksubs.o
+lex.o
+main.o
+subs.o
+toktab.o
+toomf
+toomf.o
