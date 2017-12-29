@@ -34,14 +34,17 @@
  */
 /*
  * @File: wlan_pci.h
- * 
- * @Abstract: 
- * 
+ *
+ * @Abstract:
+ *
  * @Notes:
  */
 
 #ifndef _WLAN_PCI_H
 #define _WLAN_PCI_H
+
+#include <adf_os_stdtypes.h>
+#include <adf_os_types.h>
 
 typedef int (*A_PCI_INIT_FUNC)(void);
 

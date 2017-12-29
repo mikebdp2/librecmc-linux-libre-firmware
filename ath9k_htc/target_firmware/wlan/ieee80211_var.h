@@ -47,7 +47,7 @@
 /*
  * Built-in implementation for local skb free. Only interesting for platforms
  * that pass skbs between OS instances.
- */ 
+ */
 #define ieee80211_tgt_free_local_nbuf( _nbuf)    ieee80211_tgt_free_nbuf( _nbuf)
 
 
@@ -218,5 +218,10 @@ ieee80211_anyhdrsize(const void *data)
 	} else
 		return ieee80211_hdrsize(data);
 }
+
+a_status_t
+ieee80211_tgt_crypto_encap(struct ieee80211_frame *wh,
+			   struct ieee80211_node_target *ni,
+		           a_uint8_t keytype);
 
 #endif
