@@ -40,7 +40,7 @@ case "$1" in
 		fi
 
 		install -m 644 carlfw/carl9170.fw \
-			carl9170-$CONFIG_CARL9170FW_RELEASE_VERSION.fw
+			./carl9170-$CONFIG_CARL9170FW_RELEASE_VERSION.fw
 		echo "done."
 	;;
 

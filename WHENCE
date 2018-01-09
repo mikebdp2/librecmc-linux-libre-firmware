@@ -104,7 +104,8 @@ From https://git.kernel.org/pub/scm/utils/cis-tools/cis-tools.git
 
 Driver: carl9170 -- Atheros AR9170 802.11 draft-n USB driver
 
-Version: 1.9.9
+Version: Based on commit 467556acea56f361a21b2a3761ca056b9da2d237 
+dated Nov 5 2017.
 
 Licence: GPLv2 or later.
 

@@ -69,6 +69,8 @@ static const struct feature_list known_otus_features_v1[] = {
 	CHECK_FOR_FEATURE(CARL9170FW_FIXED_5GHZ_PSM),
 	CHECK_FOR_FEATURE(CARL9170FW_HW_COUNTERS),
 	CHECK_FOR_FEATURE(CARL9170FW_RX_BA_FILTER),
+	CHECK_FOR_FEATURE(CARL9170FW_HAS_WREGB_CMD),
+	CHECK_FOR_FEATURE(CARL9170FW_PATTERN_GENERATOR),
 };
 
 static void check_feature_list(const struct carl9170fw_desc_head *head,
@@ -239,8 +241,6 @@ static const struct {
 	ADD_HANDLER(WOL, show_wol_desc),
 	ADD_HANDLER(LAST, show_last_desc),
 };
-
-static const uint8_t otus_magic[4] = { OTUS_MAGIC };
 
 static void show_desc_head(struct carl9170fw_desc_head *head)
 {

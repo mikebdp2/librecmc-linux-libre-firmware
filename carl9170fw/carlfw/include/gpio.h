@@ -16,8 +16,7 @@
  * GNU General Public License for more details.
  *
  * You should have received a copy of the GNU General Public License along
- * with this program; if not, write to the Free Software Foundation, Inc.,
- * 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301 USA.
+ * with this program; If not, see <http://www.gnu.org/licenses/>.
  */
 
 #ifndef __CARL9170FW_GPIO_H
@@ -35,6 +34,11 @@ static inline __inline void led_init(void)
 static inline __inline void led_set(const unsigned int ledstate)
 {
 	set(AR9170_GPIO_REG_PORT_DATA, ledstate);
+}
+
+static inline __inline u16 get_random_u16(void)
+{
+	return getw(AR9170_RAND_REG_NUM);
 }
 
 #ifdef CONFIG_CARL9170FW_GPIO_INTERRUPT
