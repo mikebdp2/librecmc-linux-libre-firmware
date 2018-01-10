@@ -60,7 +60,7 @@ ihex2fw:
 isci:
 	cd isci && $(MAKE)
 
-keyspan_pda: ihex2fw
+keyspan_pda: ihex2fw as31
 	cd keyspan_pda && $(MAKE)
 
 openfwwf: b43-tools
