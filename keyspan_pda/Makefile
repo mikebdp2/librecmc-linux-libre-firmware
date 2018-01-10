@@ -5,7 +5,7 @@ all: keyspan_pda.fw xircom_pgs.fw
 
 %.fw: %.S
 	$(CC) -x assembler-with-cpp -P -E -o $*.asm $<
-	as31 -l $*.asm
+	../as31/as31/as31 -l $*.asm
 	../ihex2fw/$(IHEX2FW) $*.hex $@
 
 clean:
