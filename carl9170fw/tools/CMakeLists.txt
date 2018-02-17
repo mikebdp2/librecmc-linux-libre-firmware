@@ -8,13 +8,8 @@ endif (CONFIG_CARL9170FW_MAKE_RELEASE)
 
 set(CMAKE_MODULE_PATH ${CMAKE_SOURCE_DIR}/extra)
 
-include(GCCVersion)
 include("../config.cmake")
 
-if (("${CMAKE_C_COMPILER_VERSION}" VERSION_GREATER 4.4) OR
-    ("${CMAKE_C_COMPILER_VERSION}" VERSION_EQUAL 4.4))
-
-	include_directories (../include/linux ../include/shared ../include lib include)
-	add_subdirectory(lib)
-	add_subdirectory(src)
-endif ()
+include_directories (../include/linux ../include/shared ../include lib include)
+add_subdirectory(lib)
+add_subdirectory(src)
