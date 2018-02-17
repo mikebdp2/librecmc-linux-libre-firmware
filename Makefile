@@ -23,7 +23,7 @@ all: ath9k_htc av7110 carl9170fw cis dsp56k isci keyspan_pda openfwwf usbdux
 
 a56:
 	cd a56 && $(MAKE)
-	
+
 as31:
 	cd as31 && ./configure && $(MAKE)
 
@@ -54,7 +54,7 @@ cis-tools:
 dsp56k: a56
 	cd dsp56k && $(MAKE)
 
-ihex2fw: 
+ihex2fw:
 	cd ihex2fw && $(MAKE)
 
 isci:
