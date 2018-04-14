@@ -1,6 +1,5 @@
 #
-# This card is MFC-compliant, but identifies itself as single 
-function
+# This card is MFC-compliant, but identifies itself as single function
 #
 dev_info
   NULL 0ns, 512b
