@@ -58,8 +58,8 @@ between versions.
 
 Every change, no matter how well-intentioned, introduces the potential
 for unexpected problems. For this reason changes on a release branch
-are more stringent, as opposed to "anything can change" philosophy of
-the master branch.
+are more stringent, as opposed to the "anything can change" 
+philosophy of the master branch.
 
 There are only two types of changes that can be made to a release
 branch:
