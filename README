@@ -7,11 +7,9 @@ Linux-libre [1].
 Please review the included INSTALL file for information about how to 
 build the included firmware from source.
 
-To make changes to this repository, please send a patch to the GNU 
-Linux-libre mailing list [2].
-
-When adding firmware your patch must update the WHENCE file to 
-clearly state the license of the firmware and where it came from.
+To report a bug or make changes to this repository, please send a 
+patch to the GNU Linux-libre mailing list [2]. See the included 
+CONTRIBUTING file for more information.
 
 [0] https://www.gnu.org/philosophy/free-sw.html
 [1] https://www.fsfla.org/ikiwiki/selibre/linux-libre/
