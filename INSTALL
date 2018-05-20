@@ -25,13 +25,16 @@ system:
                 - arm-linux-gnueabi-gcc
                 - arm-linux-gnueabi-ld
                 - arm-linux-gnueabi-objcopy
+		- arm-none-eabi-gcc
+		- arm-none-eabi-objcopy
+		- arm-none-eabi-as
 
 CARL9170 Firmware Configuration
 When building the carl9170 firmware you will be prompted with
 configuration questions.
 
 -----
-Copyright (C) 2017 Jason Self <j@jxself.org>
+Copyright (C) 2017, 2018 Jason Self <j@jxself.org>
 Copying and distribution of this file, with or without modification,
 are permitted in any medium without royalty provided the copyright
 notice and this notice are preserved.  This file is offered as-is,
