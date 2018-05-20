@@ -1,4 +1,4 @@
-CROSS_COMPILE = arm-none-eabi-
+export CROSS_COMPILE = arm-none-eabi-
 export DC_ARM_CFLAGS="-O2"
 export DC_ARM_OBJCOPY="$(CROSS_COMPILE)objcopy"
 export DC_ARM_CC="$(CROSS_COMPILE)gcc"
