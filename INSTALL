@@ -14,7 +14,7 @@ can override this with something like:
 
 In order to build everything you will need the following on the host 
 system:
-	* A C compiler, like GCC
+	* A C/C++ compiler, like GCC
 	* Cmake
 	* GNU Bison/YACC
 	* GNU Flex
@@ -28,6 +28,11 @@ system:
 		- arm-none-eabi-gcc
 		- arm-none-eabi-objcopy
 		- arm-none-eabi-as
+
+On GNU/Linux distros that use apt you can install these with:
+
+apt install binutils-arm-linux-gnueabi binutils-arm-none-eabi bison \
+cmake flex g++ gcc gcc-arm-linux-gnueabi gcc-arm-none-eabi gperf make wget
 
 CARL9170 Firmware Configuration
 When building the carl9170 firmware you will be prompted with
