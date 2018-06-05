@@ -16,5 +16,6 @@ not playback any sound.
 The firmware, by default, should be loaded to /lib/firmware/ and should
 be named aica_firmware.bin.
 
-To use the firmware you will need at least Linux-libre version 4.17. 
-Earlier versions don't include the appropriate deblobbing changes.
+To use the firmware you will need at least Linux-libre version 
+4.16.4. Earlier versions don't include the appropriate deblobbing 
+changes.
