@@ -16,6 +16,7 @@ case "$1" in
 
 	compile)
 		echo "Compile time..."
+		make carl9170.elf
 		make
 	;;
 
