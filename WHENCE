@@ -103,8 +103,8 @@ From http://wiki.erazor-zone.de/doku.php?id=wiki:projects:linux:as31
 
 Driver: ath9k_htc - Atheros HTC devices (USB)
 
-Version: Based on commit 014ff6fde0fab968eb5b4365e83a93a2fff452c2
-dated January 28 2018
+Version: Based on commit c5830098717628392ddea2c8397721c3efefb46b
+dated December 14 2020
 
 Licence: Free software. See ath9k_htc/LICENCE.TXT for details.
 
