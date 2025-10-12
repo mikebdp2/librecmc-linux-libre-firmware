@@ -156,8 +156,8 @@ dated May 3 2025
 
 Driver: carl9170 -- Atheros AR9170 802.11 draft-n USB driver
 
-Version: Based on commit 2f3ccb41237fba9e8dd7543d3b11c0746a5d8313
-dated February 5 2022.
+Version: Based on commit e7ba7bff583fbf02cf390b0acd32754fd288a62b
+dated August 17 2025.
 
 Licence: GPLv2 or later.
 
