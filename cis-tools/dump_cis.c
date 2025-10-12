@@ -5,7 +5,7 @@
     dump_cis.c 1.63 2001/11/30 23:10:17
 
     The contents of this file are subject to the Mozilla Public
-    License Version 2.0 (the "License"); you may not use this file
+    License Version 1.1 (the "License"); you may not use this file
     except in compliance with the License. You may obtain a copy of
     the License at http://www.mozilla.org/MPL/
 

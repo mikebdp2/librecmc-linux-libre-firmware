@@ -1,13 +1,13 @@
 cis-tools
 =========
 
-This is a package of the CIS file tools from pcmcia-cs, updated to 
-build with a current GNU toolchain and to run without kernel-side 
-Card Services.
+This is a package of the CIS file tools from pcmcia-cs,
+updated to build with a current GNU toolchain and to run
+without kernel-side Card Services.
 
-The original author and copyright holder is David A. Hinds 
-<dahinds@users.sourceforge.net>.  See COPYING for further copyright 
-details.
+The original author and copyright holder is David A. Hinds
+<dahinds@users.sourceforge.net>.  See COPYING and LICENSE
+for further copyright details.
 
-This package has been put together by Ben Hutchings 
+This package has been put together by Ben Hutchings
 <ben@decadent.org.uk>.

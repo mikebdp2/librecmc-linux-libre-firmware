@@ -149,6 +149,9 @@ License: Dual MPL2/GPL2.
 
 From https://git.kernel.org/pub/scm/utils/cis-tools/cis-tools.git
 
+Version: Based on commit 6d80f5fe05be80aa86e3af07a8558d4c283e45c1
+dated May 3 2025
+
 --------------------------------------------------------------------------
 
 Driver: carl9170 -- Atheros AR9170 802.11 draft-n USB driver

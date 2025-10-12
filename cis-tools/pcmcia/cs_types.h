@@ -2,7 +2,7 @@
  * cs_types.h 1.20 2002/04/17 02:52:39
  *
  * The contents of this file are subject to the Mozilla Public License
- * Version 2.0 (the "License"); you may not use this file except in
+ * Version 1.1 (the "License"); you may not use this file except in
  * compliance with the License. You may obtain a copy of the License
  * at http://www.mozilla.org/MPL/
  *
