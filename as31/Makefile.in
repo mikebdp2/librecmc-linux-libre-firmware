@@ -70,7 +70,7 @@ PACKAGE = @PACKAGE@
 VERSION = @VERSION@
 YACC = @YACC@
 
-SUBDIRS = as31
+SUBDIRS = as31 examples
 ACLOCAL_M4 = $(top_srcdir)/aclocal.m4
 mkinstalldirs = $(SHELL) $(top_srcdir)/mkinstalldirs
 CONFIG_CLEAN_FILES = 

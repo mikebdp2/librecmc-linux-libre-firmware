@@ -1,1 +1,1 @@
-SUBDIRS = as31
+SUBDIRS = as31 examples

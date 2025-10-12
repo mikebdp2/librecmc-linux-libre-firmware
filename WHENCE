@@ -64,8 +64,7 @@ ftp://ftp.alsa-project.org/pub/firmware/alsa-firmware-1.0.29.tar.bz2
 
 as31: An Intel 8031/8051 assembler
 
-Version: 2.3.1 with some additional patches from the Debian as31 
-package.
+Version: 2.3.1-12
 
 License: The 3-Clause BSD License
 
@@ -97,7 +96,7 @@ LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY
 WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE 
 POSSIBILITY OF SUCH DAMAGE.
 
-From http://wiki.erazor-zone.de/doku.php?id=wiki:projects:linux:as31
+From https://salsa.debian.org/debian/as31
 
 --------------------------------------------------------------------------
 

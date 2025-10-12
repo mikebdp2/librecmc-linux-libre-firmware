@@ -1,0 +1,14 @@
+Source: as31
+Section: devel
+Priority: optional
+Maintainer: Bdale Garbee <bdale@gag.com>
+Build-Depends: debhelper (>= 13)
+Standards-Version: 4.6.0
+Vcs-Git: https://salsa.debian.org/debian/as31.git
+Vcs-Browser: https://salsa.debian.org/debian/as31
+
+Package: as31
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}
+Description: Intel 8031/8051 assembler
+ This is a fast, simple, easy to use Intel 8031/8051 assembler.

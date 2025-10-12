@@ -65,4 +65,4 @@ dnl ********************************************************************
 dnl Output
 dnl ********************************************************************
 
-AC_OUTPUT(Makefile as31/Makefile)
+AC_OUTPUT(Makefile as31/Makefile examples/Makefile)
