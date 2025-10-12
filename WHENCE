@@ -102,8 +102,8 @@ From https://salsa.debian.org/debian/as31
 
 Driver: ath9k_htc - Atheros HTC devices (USB)
 
-Version: Based on commit d856466a068afe4069335257c0d28295ff777d92
-dated May 22 2022
+Version: Based on commit e888634a85e7e4e3197b42ab3daa33de5c1744fd
+dated November 3 2023
 
 Licence: Free software. See ath9k_htc/LICENCE.TXT for details.
 
