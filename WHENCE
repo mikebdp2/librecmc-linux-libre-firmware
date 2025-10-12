@@ -48,10 +48,10 @@ From http://www.zdomain.com/a56.html
 
 aica: Firmware for the sound card in the Sega Dreamcast
 
-Version: Based on commit fae2358ca346842f3f4d36237be3994fe6135139
-dated 7 October 2020
+Version: Based on commit 99b905a977d5949f5cf7ff890e55a365f6dfd0cc
+dated 29 July 2025
 
-License: KOS License (see README.KOS)
+License: KOS License (see LICENSE.KOS)
 
 From:
 Firmware from KallistiOS:

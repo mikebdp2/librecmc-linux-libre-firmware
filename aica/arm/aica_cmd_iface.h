@@ -1,7 +1,7 @@
 /* KallistiOS ##version##
 
    aica_cmd_iface.h
-   (c)2000-2002 Dan Potter
+   (c)2000-2002 Megan Potter
 
    Definitions for the SH-4/AICA interface. This file is meant to be
    included from both the ARM and SH-4 sides of the fence.
@@ -39,5 +39,9 @@
 
 /* Quick access to the AICA channels */
 #define AICA_CHANNEL(x)     (AICA_MEM_CHANNELS + (x) * sizeof(aica_channel_t))
+
+/* Channels status register bits */
+#define AICA_CHANNEL_KEYONEX   0x8000
+#define AICA_CHANNEL_KEYONB    0x4000
 
 #endif  /* __ARM_AICA_CMD_IFACE_H */

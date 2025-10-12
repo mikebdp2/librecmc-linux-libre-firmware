@@ -4,7 +4,7 @@
 /* volatile unsigned char *dc_snd_base = (unsigned char *)0x00800000; */
 #define dc_snd_base ((volatile unsigned char *)0x00800000)
 
-/* Some convienence macros */
+/* Some convenience macros */
 #define SNDREG32A(x) ((volatile unsigned long *)(dc_snd_base + (x)))
 #define SNDREG32(x) (*SNDREG32A(x))
 #define SNDREG8A(x) (dc_snd_base + (x))
@@ -14,7 +14,7 @@
 #define CHNREG8A(chn, x) SNDREG8A(0x80*(chn) + (x))
 #define CHNREG8(chn, x) (*CHNREG8A(chn, x))
 
-void aica_init();
+void aica_init(void);
 void aica_play(int ch, int delay);
 void aica_sync_play(uint32 chmap);
 void aica_stop(int ch);
