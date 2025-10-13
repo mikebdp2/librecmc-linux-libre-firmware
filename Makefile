@@ -17,7 +17,7 @@ shell=/bin/bash
 prefix=/lib/firmware
 install_program=install
 
-.PHONY:	all test clean install a56 as31 aica ath9k_htc_toolchain ath9k_htc atusb av7110 b43-tools carl9170fw-toolchain carl9170fw cis-tools cis dsp56k ihex2fw isci keyspan_pda openfwwf usbdux
+.PHONY:	all test clean install a56 as31 aica ath9k_htc_toolchain ath9k_htc atusb audioreach-topology av7110 b43-tools carl9170fw-toolchain carl9170fw cis-tools cis dsp56k ihex2fw isci keyspan_pda openfwwf usbdux
 
 all: aica ath9k_htc atusb av7110 carl9170fw cis dsp56k isci keyspan_pda openfwwf usbdux
 
@@ -38,6 +38,10 @@ ath9k_htc: ath9k_htc_toolchain
 
 atusb:
 	cd atusb && $(MAKE) atusb.dfu
+
+audioreach-topology:
+	mkdir -p audioreach-topology/build
+	cd audioreach-topology/build && cmake .. && $(MAKE)
 
 av7110:
 	cd av7110 && $(MAKE)
@@ -85,6 +89,7 @@ clean:
 	cd ath9k_htc && $(MAKE) toolchain-clean
 	cd ath9k_htc && $(MAKE) -C target_firmware clean
 	cd atusb && $(MAKE) clean
+	rm -rf audioreach-topology/build
 	cd av7110 && $(MAKE) clean
 	cd carl9170fw/toolchain && $(MAKE) clean
 	if [ -a carl9170fw/Makefile ]; then cd carl9170fw && $(MAKE) clean; fi;
@@ -105,6 +110,11 @@ install:
 		ln -s ath9k_htc/htc_7010-1.4.0.fw $(prefix)/htc_7010.fw; fi;
 	if [ -a atusb/atusb.dfu ]; then $(install_program) -D atusb/atusb.dfu $(prefix)/atusb/atusb.dfu; fi;
 	if [ -a av7110/bootcode.bin ]; then $(install_program) -D av7110/bootcode.bin $(prefix)/av7110/bootcode.bin; fi;
+	if [ -d audioreach-topology/build ]; then \
+		cd audioreach-topology/build && find . -name "*-tplg.bin" | while read -r file; do \
+			$(install_program) -D "$$file" "$(DESTDIR)$(prefix)/$${file#./}"; \
+		done; \
+	fi
 	if [ -a cis/3CCFEM556.cis ]; then $(install_program) -D cis/3CCFEM556.cis $(prefix)/cis/3CCFEM556.cis; fi;
 	if [ -a cis/3CXEM556.cis ]; then $(install_program) -D cis/3CXEM556.cis $(prefix)/cis/3CXEM556.cis; fi;
 	if [ -a cis/COMpad2.cis ]; then $(install_program) -D cis/COMpad2.cis $(prefix)/cis/COMpad2.cis; fi;

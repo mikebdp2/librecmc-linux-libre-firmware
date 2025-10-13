@@ -16,11 +16,13 @@ In order to build everything you will need the following on the host
 system:
 
     * A C/C++ compiler, like GCC
+    * ALSA Topology Compiler (alsatplg)
     * Cmake
     * dfu-util - Device Firmware Upgrade Utilities
     * GNU Bison/YACC
     * GNU Flex
     * GNU Gperf
+    * GNU M4
     * GNU Make
     * GNU Wget
     * GNU C cross-compiler for AVR
@@ -35,9 +37,10 @@ system:
 
 On GNU/Linux distros that use apt you can install these with:
 
-    apt install gcc-avr avr-libc binutils-arm-linux-gnueabi \
-    binutils-arm-none-eabi bison cmake dfu-util flex g++ gcc \
-    gcc-arm-linux-gnueabi gcc-arm-none-eabi gperf make wget
+    apt install alsa-utils gcc-avr avr-libc \
+    binutils-arm-linux-gnueabi binutils-arm-none-eabi bison cmake \
+    dfu-util flex g++ gcc gcc-arm-linux-gnueabi gcc-arm-none-eabi \
+    gperf m4 make wget
 
 CARL9170 Firmware Configuration
 -------------------------------
